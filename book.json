@@ -1,0 +1,39 @@
+{
+  "series": "The Mathematics of Relational Organisation",
+  "volume": "Volume VII",
+  "title": "The Organisation of Matter",
+  "subtitle": "Exclusion, stable sectors and the records of conversion",
+  "author": "Serdar Yaman",
+  "date": "December 2026",
+  "edition": "Review edition",
+  "slug": "the-organisation-of-matter",
+  "requires": [
+    "what-present-relations-determine",
+    "distinctions-in-relation",
+    "native-dynamics-and-reachability",
+    "records-and-prediction",
+    "persistence-formation-and-release"
+  ],
+  "orcid": "0009-0005-8060-5126",
+  "version": "1.0.0",
+  "release_date": "2026-12-15",
+  "publication_doi": "10.5281/zenodo.25242311",
+  "software_doi": "10.5281/zenodo.25242375",
+  "summary": "A particle type is specified here by what an admitted family of encounters preserves. We separate occupation counting from antisymmetric support, calculate the protection of a complete fold and construct an export of one constituent. For a finite conversion menu the stable sectors can be enumerated. In a five-dimensional sector, changing the emission phase can alter which outputs are independent while leaving all position probabilities fixed. For any known phase, the inverse acts return the intact output to the source with certainty. Copying the positions to inaccessible records lowers the best return probability within the sector to one quarter. A final example has 97 additive records and either 104 or 97 stable sectors, according to which intermediate changes are permitted.",
+  "publication_type": "working-paper",
+  "focus": 7,
+  "prerequisites": [
+    "persistence-formation-and-release"
+  ],
+  "leanRoots": [
+    "."
+  ],
+  "software_summary": "The formal companion covers selected steps in Volume VII on occupation, exclusion and finite conversion rules. The examples enumerate components and conversion sectors, test constituent exchanges and follow emitted records through subsequent contacts.",
+  "keywords": [
+    "exclusion",
+    "occupation numbers",
+    "conversion networks",
+    "stable sectors"
+  ],
+  "availability": "Run `make examples` to check the exclusion tests, fold exchange, phase and survival laws, all 256 conversion words and the plotted values in the four figures. No new experimental data are reported."
+}

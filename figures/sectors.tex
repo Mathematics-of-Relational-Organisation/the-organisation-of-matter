@@ -1,0 +1,106 @@
+\tikzset{tick/.style={text=ink,font=\sffamily\footnotesize,inner sep=1pt}}
+\node[lead,anchor=west] at (2,63) {The 39 additive records with $U=1$};
+\node[lead,anchor=west] at (98,63) {Seven joining edges};
+\draw[gridline] (96,4)--(96,64);
+\node[tick] at (5,54) {$Q$};
+\node[tick] at (92,14) {$V$};
+\foreach \v in {0,...,10}{
+ \node[tick] at ({13+7.4*\v},14) {$\v$};
+}
+\foreach \q in {-2,...,2}{
+ \node[tick] at (5,{35+7.1*\q}) {$\q$};
+}
+\newcommand{\cellpoint}[2]{\fill[accent] ({13+7.4*#2},{35+7.1*#1}) circle (1.28);}
+\newcommand{\splitpoint}[2]{\foreach \d in {-1.45,1.45}{\fill[brick] ({13+7.4*#2+\d},{35+7.1*#1}) circle (1.02);}}
+\draw[ruleink!55,line width=.3pt] (31.50,17.25) rectangle ++(7.4,7.1);
+\cellpoint{-2}{3}
+\draw[ruleink!55,line width=.3pt] (38.90,17.25) rectangle ++(7.4,7.1);
+\cellpoint{-2}{4}
+\draw[ruleink!55,line width=.3pt] (46.30,17.25) rectangle ++(7.4,7.1);
+\splitpoint{-2}{5}
+\draw[ruleink!55,line width=.3pt] (53.70,17.25) rectangle ++(7.4,7.1);
+\cellpoint{-2}{6}
+\draw[ruleink!55,line width=.3pt] (61.10,17.25) rectangle ++(7.4,7.1);
+\cellpoint{-2}{7}
+\draw[ruleink!55,line width=.3pt] (16.70,24.35) rectangle ++(7.4,7.1);
+\cellpoint{-1}{1}
+\draw[ruleink!55,line width=.3pt] (24.10,24.35) rectangle ++(7.4,7.1);
+\cellpoint{-1}{2}
+\draw[ruleink!55,line width=.3pt] (31.50,24.35) rectangle ++(7.4,7.1);
+\splitpoint{-1}{3}
+\draw[ruleink!55,line width=.3pt] (38.90,24.35) rectangle ++(7.4,7.1);
+\cellpoint{-1}{4}
+\draw[ruleink!55,line width=.3pt] (46.30,24.35) rectangle ++(7.4,7.1);
+\cellpoint{-1}{5}
+\draw[ruleink!55,line width=.3pt] (53.70,24.35) rectangle ++(7.4,7.1);
+\cellpoint{-1}{6}
+\draw[ruleink!55,line width=.3pt] (61.10,24.35) rectangle ++(7.4,7.1);
+\splitpoint{-1}{7}
+\draw[ruleink!55,line width=.3pt] (68.50,24.35) rectangle ++(7.4,7.1);
+\cellpoint{-1}{8}
+\draw[ruleink!55,line width=.3pt] (75.90,24.35) rectangle ++(7.4,7.1);
+\cellpoint{-1}{9}
+\draw[ruleink!55,line width=.3pt] (9.30,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{0}
+\draw[ruleink!55,line width=.3pt] (16.70,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{1}
+\draw[ruleink!55,line width=.3pt] (24.10,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{2}
+\draw[ruleink!55,line width=.3pt] (31.50,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{3}
+\draw[ruleink!55,line width=.3pt] (38.90,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{4}
+\draw[ruleink!55,line width=.3pt] (46.30,31.45) rectangle ++(7.4,7.1);
+\splitpoint{0}{5}
+\draw[ruleink!55,line width=.3pt] (53.70,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{6}
+\draw[ruleink!55,line width=.3pt] (61.10,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{7}
+\draw[ruleink!55,line width=.3pt] (68.50,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{8}
+\draw[ruleink!55,line width=.3pt] (75.90,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{9}
+\draw[ruleink!55,line width=.3pt] (83.30,31.45) rectangle ++(7.4,7.1);
+\cellpoint{0}{10}
+\draw[ruleink!55,line width=.3pt] (16.70,38.55) rectangle ++(7.4,7.1);
+\cellpoint{1}{1}
+\draw[ruleink!55,line width=.3pt] (24.10,38.55) rectangle ++(7.4,7.1);
+\cellpoint{1}{2}
+\draw[ruleink!55,line width=.3pt] (31.50,38.55) rectangle ++(7.4,7.1);
+\splitpoint{1}{3}
+\draw[ruleink!55,line width=.3pt] (38.90,38.55) rectangle ++(7.4,7.1);
+\cellpoint{1}{4}
+\draw[ruleink!55,line width=.3pt] (46.30,38.55) rectangle ++(7.4,7.1);
+\cellpoint{1}{5}
+\draw[ruleink!55,line width=.3pt] (53.70,38.55) rectangle ++(7.4,7.1);
+\cellpoint{1}{6}
+\draw[ruleink!55,line width=.3pt] (61.10,38.55) rectangle ++(7.4,7.1);
+\splitpoint{1}{7}
+\draw[ruleink!55,line width=.3pt] (68.50,38.55) rectangle ++(7.4,7.1);
+\cellpoint{1}{8}
+\draw[ruleink!55,line width=.3pt] (75.90,38.55) rectangle ++(7.4,7.1);
+\cellpoint{1}{9}
+\draw[ruleink!55,line width=.3pt] (31.50,45.65) rectangle ++(7.4,7.1);
+\cellpoint{2}{3}
+\draw[ruleink!55,line width=.3pt] (38.90,45.65) rectangle ++(7.4,7.1);
+\cellpoint{2}{4}
+\draw[ruleink!55,line width=.3pt] (46.30,45.65) rectangle ++(7.4,7.1);
+\splitpoint{2}{5}
+\draw[ruleink!55,line width=.3pt] (53.70,45.65) rectangle ++(7.4,7.1);
+\cellpoint{2}{6}
+\draw[ruleink!55,line width=.3pt] (61.10,45.65) rectangle ++(7.4,7.1);
+\cellpoint{2}{7}
+\fill[accent] (11,5) circle (1.28);
+\node[tick,anchor=west] at (15,5) {One sector};
+\foreach \d in {-1.45,1.45}{\fill[brick] (51+\d,5) circle (1.02);}
+\node[tick,anchor=west] at (55,5) {Two sectors};
+\node[platecap] at (109,54) {$Q$};
+\node[platecap] at (124,54) {$V$};
+\node[platecap] at (144,54) {Spectator $w$};
+\draw[gridline] (101,51)--(155,51);
+\foreach \q/\v/\word [count=\r from 0] in {-2/5/cC,-1/3/c,-1/7/cBC,0/5/Bc,1/3/b,1/7/bBC,2/5/bB}{
+ \node[tick] at (109,{47-6*\r}) {$\q$};
+ \node[tick] at (124,{47-6*\r}) {$\v$};
+ \node[tick,text=brick] at (144,{47-6*\r}) {$\word$};
+}
+\node[tick] at (128,4.5) {$aw\longleftrightarrow nxyw$};

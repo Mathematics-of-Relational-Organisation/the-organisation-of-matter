@@ -1,0 +1,36 @@
+volume,id,number,kind,title,page,source,line,section
+Volume VII,D.27,1.1,Theorem,Coincidence and the exclusion floor,5,the-organisation-of-matter.md,31,"1. Exclusion, cost and the complete fold / 1.1 What exclusion implies for a matched cut"
+Volume VII,D.28,1.2,Theorem,Inward holding and external capacity,5,the-organisation-of-matter.md,47,"1. Exclusion, cost and the complete fold / 1.1 What exclusion implies for a matched cut"
+Volume VII,D.29,1.3,Theorem,Coherent exclusion and complete folds,6,the-organisation-of-matter.md,63,"1. Exclusion, cost and the complete fold / 1.1 What exclusion implies for a matched cut"
+Volume VII,D.30,1.4,Proposition,Complete-fold readings and stationarity,6,the-organisation-of-matter.md,83,"1. Exclusion, cost and the complete fold / 1.2 Complete folds, basis words and amplitudes"
+Volume VII,R.15,1.5,Proposition,Support counts and finite accounts,7,the-organisation-of-matter.md,103,"1. Exclusion, cost and the complete fold / 1.2 Complete folds, basis words and amplitudes"
+Volume VII,D.36,1.6,Theorem,Finite complete pair certificate,8,the-organisation-of-matter.md,126,"1. Exclusion, cost and the complete fold / 1.3 Finite coincidence tests and their records"
+Volume VII,D.37,1.7,Proposition,Many-constituent exclusion certificate,11,the-organisation-of-matter.md,234,"1. Exclusion, cost and the complete fold / 1.4 Defect bounds and the correlation floor"
+Volume VII,D.38,1.8,Proposition,Sharp many-constituent correlation floor,13,the-organisation-of-matter.md,282,"1. Exclusion, cost and the complete fold / 1.4 Defect bounds and the correlation floor"
+Volume VII,D.39,1.9,Proposition,Resolved signatures of a complete fold,14,the-organisation-of-matter.md,331,"1. Exclusion, cost and the complete fold / 1.5 Occupation signatures on part of a fold"
+Volume VII,R.46,2.1,Theorem,Native stationarity within a finite algebra,16,the-organisation-of-matter.md,369,"2. Protection, opening and constituent export / 2.1 When native acts leave a pure state fixed"
+Volume VII,R.62,2.2,Corollary,Complete-fold consequence,17,the-organisation-of-matter.md,395,"2. Protection, opening and constituent export / 2.1 When native acts leave a pure state fixed"
+Volume VII,O.36,2.3,Theorem,Block release and full factorisation of a complete fold,18,the-organisation-of-matter.md,426,"2. Protection, opening and constituent export / 2.2 Releasing a fold across one cut or all cuts"
+Volume VII,M.25,2.4,Proposition,A constituent exchange across two folds,20,the-organisation-of-matter.md,472,"2. Protection, opening and constituent export / 2.3 Opening a fold by exchanging one constituent"
+Volume VII,M.7,2.5,Proposition,Core readings,21,the-organisation-of-matter.md,497,"2. Protection, opening and constituent export / 2.4 What a protected core can reveal"
+Volume VII,M.20,2.6,Construction,Core-sensitive records and native constituent export,23,the-organisation-of-matter.md,550,"2. Protection, opening and constituent export / 2.5 Recording and exporting a constituent"
+Volume VII,M.4,3.1,Proposition,Finite occupation register,27,the-organisation-of-matter.md,656,"3. Occupation, exterior readings and signed labels / 3.1 Occupation registers and collective ladders"
+Volume VII,M.5,3.2,Proposition,Occupation bridges,27,the-organisation-of-matter.md,672,"3. Occupation, exterior readings and signed labels / 3.1 Occupation registers and collective ladders"
+Volume VII,M.6,3.3,Proposition,Finite collective ladder,28,the-organisation-of-matter.md,686,"3. Occupation, exterior readings and signed labels / 3.1 Occupation registers and collective ladders"
+Volume VII,M.8,3.4,Construction,Fold with a spectral shell,29,the-organisation-of-matter.md,727,"3. Occupation, exterior readings and signed labels / 3.2 Exclusion, correlation and a readable shell"
+Volume VII,M.9,3.5,Proposition,Parity and neutral elevation,30,the-organisation-of-matter.md,758,"3. Occupation, exterior readings and signed labels / 3.3 Signed readings and neutral elevation"
+Volume VII,M.10,4.1,Proposition,Selection by retained readings,36,the-organisation-of-matter.md,883,4. Stable particle types for a specified interaction family / 4.1 What an encounter can preserve or change
+Volume VII,M.11,4.2,Construction,Correlated pair transfer,36,the-organisation-of-matter.md,895,4. Stable particle types for a specified interaction family / 4.2 Transferring a source into a pair
+Volume VII,M.15,4.3,Theorem,Conserved additive readings,37,the-organisation-of-matter.md,954,4. Stable particle types for a specified interaction family / 4.3 Deriving signed readings from the allowed transitions
+Volume VII,M.30,4.4,Theorem,Elementary sectors and additive types,39,the-organisation-of-matter.md,997,4. Stable particle types for a specified interaction family / 4.4 Stable sectors and the choice of conversions
+Volume VII,M.16,5.1,Construction,Protection and conserved balances do not select a shell continuation,41,the-organisation-of-matter.md,1034,"5. Conversion, binding and reassembly / 5.1 A protected core with two shell continuations"
+Volume VII,M.17,5.2,Proposition,Complete phase range and support certificate,42,the-organisation-of-matter.md,1062,"5. Conversion, binding and reassembly / 5.2 Phase readings and the need for a support test"
+Volume VII,M.31,5.3,Construction,Equal output counts with different binding,43,the-organisation-of-matter.md,1128,"5. Conversion, binding and reassembly / 5.3 Binding and reassembly at equal output counts"
+Volume VII,M.32,5.4,Proposition,Reassembly and loss of phase information,44,the-organisation-of-matter.md,1148,"5. Conversion, binding and reassembly / 5.3 Binding and reassembly at equal output counts"
+Volume VII,M.37,5.5,Proposition,Transport of a binary distinction in a conversion,45,the-organisation-of-matter.md,1168,"5. Conversion, binding and reassembly / 5.4 When does symmetry require a third output?"
+Volume VII,M.18,6.1,Theorem,Phase-independent complete record law,47,the-organisation-of-matter.md,1209,"6. Emission, return and survival / 6.1 A common record law for different phases"
+Volume VII,M.19,6.2,Theorem,Recorded first exit under fixed native shell extents,48,the-organisation-of-matter.md,1246,"6. Emission, return and survival / 6.2 First exit at fixed shell extent"
+Volume VII,M.21,6.3,Theorem,Survival and censored mean at fixed shell extent,50,the-organisation-of-matter.md,1323,"6. Emission, return and survival / 6.2 First exit at fixed shell extent"
+Volume VII,M.22,6.4,Proposition,Constant hazard and accumulated shell extent,51,the-organisation-of-matter.md,1363,"6. Emission, return and survival / 6.3 Constant hazard and accumulated extent"
+Volume VII,M.33,6.5,Theorem,Survival with fresh receivers,52,the-organisation-of-matter.md,1407,"6. Emission, return and survival / 6.4 Fresh receivers and the comparison of survival laws"
+Volume VII,M.36,7.1,Theorem,Two neutral carriers and a blocked intermediate,56,the-organisation-of-matter.md,1493,7. Which neutral carrier can act? / 7.1 When a blocked intermediate splits a sector

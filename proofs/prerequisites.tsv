@@ -1,0 +1,49 @@
+volume	reference	id	number	kind	title
+Volume II	1	7.10	7.10	Theorem	Inward holding and the available capacity
+Volume II	1	7.11	7.11	Theorem	Shared information and repeated registration
+Volume II	1	7.13	7.13	Theorem	Coincidence and the sharp information bound
+Volume II	1	7.14	7.14	Theorem	Occupation bounds and the complete fold
+Volume II	1	7.17	7.17	Theorem	Parity of the marginal spectrum
+Volume III	2	D.32	1.4	Lemma	Positive support calculus
+Volume III	2	D.17	1.23	Theorem	Universal preservation on a cut
+Volume III	2	D.35	1.26	Lemma	Binary action
+Volume III	2	M.12	2.4	Proposition	Native spectral comb
+Volume III	2	O.20	3.8	Proposition	Correlation across resolutions
+Volume III	2	O.37	3.9	Proposition	Complete correlation budget
+Volume III	2	D.25	3.11	Theorem	Overlapping correlation account
+Volume III	2	D.26	4.8	Definition	Normalised exchange
+Volume III	2	R.36	5.2	Theorem	Full native-orbit reachability
+Volume III	2	R.38	5.4	Theorem	Sharp native reading range
+Volume III	2	R.39	5.6	Theorem	Maximum native activity and its complete directions
+Volume III	2	R.47	5.8	Theorem	Complete fixed-cost one-act range on a two-level stage
+Volume IV	3	M.14	2.3	Theorem	Actual influence
+Volume IV	3	T.18	4.2	Proposition	Native binary recording
+Volume IV	3	T.19	4.3	Proposition	Uniform native transfer and recording
+Volume IV	3	T.10	5.3	Theorem	Local operations and joint correlations
+Volume IV	3	O.53	6.5	Construction	Represented memory control separates continuations
+Volume V	4	M.3	2.4	Theorem	Fixed readings and mode widths
+Volume V	4	R.7	3.2	Proposition	Parent and marginal accounts
+Volume V	4	R.35	3.6	Construction	Native realisation at a specified extent
+Volume V	4	R.48	3.7	Proposition	Repeated fresh native contacts and a terminal record
+Volume V	4	O.14	3.10	Theorem	Restoration reserve
+Volume V	4	O.19	4.1	Theorem	Finest correlation partition
+Volume V	4	O.25	5.1	Theorem	Exact leakage and faithful-support protection
+Volume V	4	O.26	5.2	Theorem	Crossing-block bound
+Volume V	4	O.27	5.3	Theorem	Finite test and first escape order
+Volume V	4	O.28	5.4	Theorem	Word protection
+Volume V	4	O.29	5.5	Proposition	Retention along a recomputed native word
+Volume V	4	O.30	5.6	Construction	Balanced native MASA transfer
+Volume V	4	O.31	5.7	Corollary	Rank criterion and unrestricted escape range
+Volume V	4	M.29	5.8	Theorem	Stable sectors of binary encounters
+Volume V	4	O.32	6.1	Theorem	Extent to a target class
+Volume V	4	O.33	6.2	Theorem	Exact support-probability extent
+Volume V	4	O.34	6.3	Theorem	Bipartite factorisation extent
+Volume V	4	O.35	6.4	Theorem	Sharp extent for correlation formation
+Volume V	4	O.38	7.1	Theorem	Spectral criterion for internal decorrelation
+Volume V	4	O.39	7.2	Proposition	A residual correlation floor from a qubit-pair spectrum
+Volume V	4	O.40	7.3	Theorem	Exact local-erasure account and capacity bound
+Volume V	4	O.41	7.4	Theorem	Marginal-preserving decorrelation resources
+Volume V	4	O.42	7.6	Theorem	Marginal-preserving decorrelation extent
+Volume V	4	O.43	7.7	Proposition	Formation reserve
+Volume V	4	O.44	8.1	Theorem	History-fibre sector certificate
+Volume V	4	O.47	8.4	Proposition	Finite first-exit instrument

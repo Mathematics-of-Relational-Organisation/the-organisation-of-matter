@@ -1,0 +1,36 @@
+id	number	kind	title	page	line	modules
+D.27	1.1	Theorem	Coincidence and the exclusion floor	5	31	
+D.28	1.2	Theorem	Inward holding and external capacity	5	47	
+D.29	1.3	Theorem	Coherent exclusion and complete folds	6	63	
+D.30	1.4	Proposition	Complete-fold readings and stationarity	6	83	
+R.15	1.5	Proposition	Support counts and finite accounts	7	103	
+D.36	1.6	Theorem	Finite complete pair certificate	8	126	MroMatter.Exclusion MroMatter.ExclusionUnordered
+D.37	1.7	Proposition	Many-constituent exclusion certificate	11	234	MroMatter.Exclusion MroMatter.ExclusionUnordered
+D.38	1.8	Proposition	Sharp many-constituent correlation floor	13	282	MroMatter.Exclusion MroMatter.ExclusionUnordered
+D.39	1.9	Proposition	Resolved signatures of a complete fold	14	331	
+R.46	2.1	Theorem	Native stationarity within a finite algebra	16	369	
+R.62	2.2	Corollary	Complete-fold consequence	17	395	
+O.36	2.3	Theorem	Block release and full factorisation of a complete fold	18	426	
+M.25	2.4	Proposition	A constituent exchange across two folds	20	472	MroMatter.CompositeExchange
+M.7	2.5	Proposition	Core readings	21	497	
+M.20	2.6	Construction	Core-sensitive records and native constituent export	23	550	
+M.4	3.1	Proposition	Finite occupation register	27	656	
+M.5	3.2	Proposition	Occupation bridges	27	672	
+M.6	3.3	Proposition	Finite collective ladder	28	686	
+M.8	3.4	Construction	Fold with a spectral shell	29	727	
+M.9	3.5	Proposition	Parity and neutral elevation	30	758	
+M.10	4.1	Proposition	Selection by retained readings	36	883	
+M.11	4.2	Construction	Correlated pair transfer	36	895	
+M.15	4.3	Theorem	Conserved additive readings	37	954	
+M.30	4.4	Theorem	Elementary sectors and additive types	39	997	MroPersistence.Matter
+M.16	5.1	Construction	Protection and conserved balances do not select a shell continuation	41	1034	
+M.17	5.2	Proposition	Complete phase range and support certificate	42	1062	
+M.31	5.3	Construction	Equal output counts with different binding	43	1128	MroPersistence.Matter
+M.32	5.4	Proposition	Reassembly and loss of phase information	44	1148	MroPersistence.Matter
+M.37	5.5	Proposition	Transport of a binary distinction in a conversion	45	1168	
+M.18	6.1	Theorem	Phase-independent complete record law	47	1209	MroMatter.RecordedTransfer
+M.19	6.2	Theorem	Recorded first exit under fixed native shell extents	48	1246	MroMatter.RecordedTransfer
+M.21	6.3	Theorem	Survival and censored mean at fixed shell extent	50	1323	MroMatter.RecordedTransfer
+M.22	6.4	Proposition	Constant hazard and accumulated shell extent	51	1363	MroMatter.RecordedTransfer
+M.33	6.5	Theorem	Survival with fresh receivers	52	1407	MroPersistence.Matter
+M.36	7.1	Theorem	Two neutral carriers and a blocked intermediate	56	1493	
